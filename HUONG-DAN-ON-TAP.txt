@@ -1,0 +1,57 @@
+════════════════════════════════════════════════════════════
+   BỘ ÔN TẬP CUỐI HỌC KÌ I — LỚP 9 (4 MÔN) · NĂM HỌC 2026–2027
+════════════════════════════════════════════════════════════
+
+📁 CÁC FILE TRONG BỘ NÀY
+
+1. On-tap-Toan-9-Cuoi-HK1.html
+   • Đề cương Toán 9: khung 5 mục/bài, mỗi bài ≥10 ví dụ + bài tập giải chi
+     tiết từng dòng, nút đổi 2 cách giải hệ phương trình (Chuyển vế ↔ Cộng
+     đại số).
+   • 3 dãy Luyện đề điểm 10 (dễ → khó, ≥20 bài mỗi dãy).
+   • 20+ đề thi thử 90 phút bám ma trận — bấm nộp mới chấm điểm, tự lưu
+     điểm cao nhất.
+
+2. On-tap-NguVan-9-Cuoi-HK1-PhuLuc03.html
+   • Bám đúng Phụ lục 03 (đề kiểm tra chung cuối HKI — Công văn hướng dẫn
+     Thông tư 89/2026/TT-BGDDT): Tự luận 90 phút — Đọc hiểu 6,0đ (truyện
+     truyền kì / truyện thơ Nôm, ngữ liệu ngoài SGK) + Viết 4,0đ (NLXH
+     ~400 chữ). Nhận biết 40% · Thông hiểu 30% · Vận dụng 30%.
+   • Ma trận đề + kế hoạch 90 phút trên giấy thi.
+   • 6 bài ôn mở từng khối: truyền kì, truyện thơ Nôm, tri thức tiếng
+     Việt, đoạn NL văn học 70–100 chữ, NLXH 400 chữ, 8 lỗi mất điểm.
+   • 2 đề mẫu giải chi tiết từng câu: Tấm Cám (truyền kì) + lời đề từ
+     Truyện Kiều (truyện thơ Nôm), mỗi câu có nút "Xem lời giải", có bài
+     NLXH mẫu ~400 chữ kèm hướng chấm.
+
+3. On-tap-TiengAnh-9-GlobalSuccess-U1-U6.html
+   • Unit 1–6 sách Global Success: công thức ngữ pháp, từ vựng trọng tâm,
+     lưu ý dễ sai, bài tập mẫu có giải thích từng bước.
+
+4. On-tap-LichSu-DiaLy-9-Cuoi-HK1.html
+   • Lịch sử bám đúng đề cương (Bài 2 mục 1, Bài 4 mục 1, Bài 6 mục 2b,
+     Bài 8 mục 2-3-4, Bài 11 mục 2, Bài 13 mục 1-2-3, vai trò Đảng Cộng
+     sản Đông Dương trong Cách mạng tháng Tám) + Dòng thời gian.
+   • Địa lí: tổng hợp trọng tâm ôn thi.
+
+────────────────────────────────────────────────────────────
+🖥 CÁCH DÙNG
+────────────────────────────────────────────────────────────
+• Giải nén file zip, rồi mở trực tiếp từng file .html bằng trình duyệt
+  (Chrome / Edge / Safari / Firefox) — KHÔNG cần mạng, dùng được cả khi
+  Offline, trên máy tính lẫn điện thoại.
+• Giao diện tối/sáng: bấm nút 🌙/☀️ góc phải trên (máy ghi nhớ lựa chọn).
+• Mục "Ôn tập theo bài": bấm vào từng bài để mở khối kiến thức, nút
+  "Xem lời giải" để đối chiếu đáp án.
+• Đề thi thử Toán: nộp bài mới hiện điểm; điểm cao nhất được lưu trong
+  chính trình duyệt bạn đang dùng.
+• Bài học rút ra trước mỗi buổi ôn: Đọc hiểu trước — viết sau (Ngữ văn);
+  luyện đề dễ → khó (Toán).
+
+────────────────────────────────────────────────────────────
+📌 LƯU Ý
+────────────────────────────────────────────────────────────
+• Giữ nguyên tên file khi chia sẻ cho bạn bè.
+• Nếu mở file mà thấy trắng trang: dùng Chrome/Edge phiên bản mới, hoặc
+  kéo thả file vào cửa sổ trình duyệt.
+• Chúc ôn thi hiệu quả và điểm 10! 🍀
